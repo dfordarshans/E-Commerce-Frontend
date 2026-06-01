@@ -1,0 +1,65 @@
+.faq-hero {
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+  border-bottom: 1px solid #c8e6c9;
+}
+
+.faq-hero-icon {
+  font-size: 3.5rem;
+}
+
+.faq-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.faq-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.faq-question {
+  background-color: #f9f9f9;
+  border: none;
+  padding: 14px 18px;
+  cursor: pointer;
+  transition: background 0.2s;
+  color: #333;
+}
+
+.faq-question:hover {
+  background-color: #e8f5e9;
+}
+
+.faq-chevron {
+  color: #28a745;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.faq-answer {
+  border-top: 1px solid #e0e0e0;
+  background-color: #fff;
+}
+
+.faq-cat-badge {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.faq-cat-badge[data-cat="Orders"]    { background-color: #e3f2fd; color: #1565c0; }
+.faq-cat-badge[data-cat="Delivery"]  { background-color: #e8f5e9; color: #2e7d32; }
+.faq-cat-badge[data-cat="Payments"]  { background-color: #fff3e0; color: #e65100; }
+.faq-cat-badge[data-cat="Products"]  { background-color: #fce4ec; color: #880e4f; }
+.faq-cat-badge[data-cat="Account"]   { background-color: #f3e5f5; color: #6a1b9a; }
+
+.faq-cta {
+  background-color: #e8f5e9;
+}
+
+.form-control:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.2);
+}

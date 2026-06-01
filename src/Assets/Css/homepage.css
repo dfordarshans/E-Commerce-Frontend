@@ -1,0 +1,24 @@
+.hero-section {
+  background-color: #f8fff8;
+}
+
+.hero-emoji {
+  font-size: 5rem;
+  letter-spacing: 8px;
+  padding: 20px;
+}
+
+.product-emoji {
+  font-size: 4rem;
+  text-align: center;
+  padding: 20px 0 10px;
+  background-color: #f8fff8;
+}
+
+.category-card {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.category-card:hover {
+  transform: translateY(-4px);
+}

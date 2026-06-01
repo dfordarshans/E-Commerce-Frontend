@@ -1,0 +1,84 @@
+.about-hero {
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+  border-bottom: 1px solid #c8e6c9;
+}
+
+.about-hero-icon {
+  font-size: 3.5rem;
+}
+
+.about-story-visual {
+  background-color: #f1f8e9;
+  border: 2px dashed #a5d6a7;
+}
+
+.value-card {
+  border-radius: 14px;
+  transition: transform 0.2s;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+}
+
+.value-emoji {
+  font-size: 2.5rem;
+}
+
+.timeline {
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #a5d6a7;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  align-items: center;
+}
+
+.timeline-year {
+  min-width: 50px;
+  font-size: 1rem;
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  background-color: #28a745;
+  border-radius: 50%;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.timeline-content {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.team-card {
+  border-radius: 14px;
+  transition: transform 0.2s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+}
+
+.team-emoji {
+  font-size: 3rem;
+}
+
+.about-cta {
+  background: linear-gradient(135deg, #2e7d32, #43a047);
+}

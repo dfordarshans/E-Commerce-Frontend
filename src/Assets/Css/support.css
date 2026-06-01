@@ -1,0 +1,45 @@
+.support-hero {
+  background-color: #f8fff8;
+  border-bottom: 1px solid #e0f0e0;
+}
+
+.contact-card {
+  border-radius: 14px;
+  transition: transform 0.2s;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+}
+
+.contact-icon {
+  font-size: 2rem;
+}
+
+.faq-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.faq-question {
+  background-color: #f9f9f9;
+  border: none;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.faq-question:hover {
+  background-color: #e8f5e9;
+}
+
+.faq-answer {
+  border-top: 1px solid #e0e0e0;
+  background-color: #fff;
+}
+
+.form-control:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.2);
+}
